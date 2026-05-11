@@ -1,74 +1,74 @@
-# OctoAcme Project Management Documentation
+# OctoAcme Project Management Processes
 
-Welcome to the OctoAcme Project Management Docs repository. This collection of resources provides standardized guidance for managing projects, coordinating delivery, and ensuring consistent execution across the organization.
+This folder centralizes OctoAcme project-management processes, checklists, and templates used across projects. Use this README as the single entry point to quickly find and follow our processes.
 
-## What is OctoAcme?
+Purpose of this Copilot Space
+- Centralize scattered project management knowledge in Copilot Spaces.
+- Convert tacit team insights into searchable, versioned artifacts.
+- Give all team members equal access to processes, decisions, and rationale.
+- Connect a repository as a structured knowledge source to ground Copilot Spaces.
+- Extract, refine, and standardize workflows collaboratively.
+- Feed validated improvements back into living documentation.
+- Accelerate onboarding and reduce single-person dependency risk.
+- Enable consistent, repeatable project execution.
 
-OctoAcme is a structured, iterative project management methodology that emphasizes customer-first delivery, clear ownership, data-informed decisions, and psychological safety. Our approach breaks projects into distinct phases—from initiation through planning, execution, release, and continuous improvement—to reduce risk, improve transparency, and accelerate delivery.
+Brief overview of OctoAcme project management
+- Purpose: Provide a consistent, repeatable approach for initiating, planning, executing, releasing, and improving projects at OctoAcme.
+- Core principles: customer-first, iterative delivery, clear ownership, data-informed decisions, psychological safety.
+- Lifecycle: Initiation → Planning → Execution → Release → Retrospective & Continuous Improvement.
+- Core roles: Project Manager (PM), Product Manager (PdM), Developers, QA, Stakeholders.
+- Key artifacts: Project One-pager, Roadmap & Release Plan, Backlog & Acceptance Criteria, Risk Register, Retrospective notes.
 
-## Key Principles
+Documentation index
+- octoacme-project-management-overview.md — high-level overview, principles, lifecycle, and communication cadence
+- octoacme-project-initiation.md — one-pager template, initiation checklist, decision gate
+- octoacme-project-planning.md — backlog templates, planning activities, risk & dependency management
+- octoacme-execution-and-tracking.md — daily/weekly rhythms, PR and CI guidance, execution checklist
+- octoacme-release-and-deployment.md — release types, deployment checklist, rollback playbook
+- octoacme-retrospective-and-continuous-improvement.md — running retros, tracking action items
+- octoacme-risks-and-communication.md — risk register, communication templates, escalation paths
+- octoacme-roles-and-personas.md — role summaries and responsibilities used across docs
 
-- **Customer-first**: Prioritize customer value and usability
-- **Iterative delivery**: Deliver small, testable increments
-- **Clear ownership**: Each project has a named Project Manager (PM) and Product Lead
-- **Data-informed decisions**: Measure impact and iterate based on evidence
-- **Psychological safety**: Encourage feedback and learning
+Quick start (common scenarios)
+- New project
+  1. Draft a Project One-pager (see initiation doc).
+  2. Align stakeholders and confirm go/no-go.
+  3. Create repo/project board skeleton and add initial docs to docs/ or .copilot/.
+- Planning
+  1. Run kickoff, build prioritized backlog with acceptance criteria.
+  2. Capture risks and dependencies in the Risk Register.
+  3. Agree release milestones and Definition of Done.
+- Execution
+  1. Follow the project board columns and small-PR practice.
+  2. Run automated CI + security scans before reviews.
+  3. Track velocity and surface blockers at weekly sync.
+- Release
+  1. Verify pre-release checklist and smoke tests.
+  2. Deploy via pipeline, run post-deploy verifications.
+  3. Publish release notes and notify stakeholders.
+- Retrospective
+  1. Run timeboxed retro, pick 2–3 action items.
+  2. Add action items to backlog with owners and due dates.
+  3. Review progress in weekly PM sync.
 
-## Documentation Index
+Communication cadence (summary)
+- Daily standups for delivery teams (or as agreed)
+- Weekly PM + PdM sync
+- Weekly delivery sync / status updates
+- Monthly stakeholder summary (or milestone-based)
+- Ad-hoc escalations following escalation paths in risks & communication doc
 
-### Core Reference
-- **[Project Management Overview](octoacme-project-management-overview.md)** — High-level introduction to OctoAcme roles, artifacts, and lifecycle
+How to use and contribute to these docs
+- Read: Start with the Project Management Overview and the doc that matches your current phase.
+- Source of truth: Treat docs/ as the canonical process folder for project-level practices.
+- Copilot context: Add project-specific artifacts or process variations to .copilot/ in the project repo to ground Copilot Spaces on project context.
+- Propose changes: Use the "Add Content to Project Management Process Docs" issue template at:
+  .github/ISSUE_TEMPLATE/add-update-content-to-process-docs.yml
+  - Or propose edits directly via a pull request.
 
-### Project Phases
-1. **[Project Initiation](octoacme-project-initiation.md)** — Validate business need, align stakeholders, and authorize work
-2. **[Project Planning](octoacme-project-planning.md)** — Turn initiatives into actionable plans and prioritized backlogs
-3. **[Execution & Tracking](octoacme-execution-and-tracking.md)** — Manage day-to-day execution and progress toward milestones
-4. **[Release & Deployment](octoacme-release-and-deployment.md)** — Standardize releases and reduce deployment risk
-5. **[Retrospective & Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md)** — Capture learnings and drive iterative improvements
+Call to action
+- Found a missing step, unclear guidance, or a better template? Open an issue using the template above (or propose edits directly via a pull request) and add relevant stakeholders for review.
 
-### Supporting Guides
-- **[Risk Management & Communication](octoacme-risks-and-communication.md)** — Identify, manage, and communicate risks and dependencies
-- **[Roles & Personas](octoacme-roles-and-personas.md)** — Definitions of typical roles and responsibilities
-
-## Quick Start
-
-**New to OctoAcme?**
-1. Start with [Project Management Overview](octoacme-project-management-overview.md) for context
-2. Review [Roles & Personas](octoacme-roles-and-personas.md) to understand team structure
-3. Follow the phase-specific guides based on where your project is in its lifecycle
-
-**Starting a new project?**
-- Use [Project Initiation](octoacme-project-initiation.md) to validate the idea and align stakeholders
-- Move to [Project Planning](octoacme-project-planning.md) once approved
-
-**In execution?**
-- Reference [Execution & Tracking](octoacme-execution-and-tracking.md) for team workflows and quality standards
-- Use [Risk Management & Communication](octoacme-risks-and-communication.md) to manage blockers and stakeholder updates
-
-**Ready to ship?**
-- Follow [Release & Deployment](octoacme-release-and-deployment.md) for a standardized, low-risk release process
-
-**Improving the process?**
-- After each sprint or milestone, run a retrospective using [Retrospective & Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md)
-
-## Using These Docs
-
-- **Keep your Project Charter updated** in your project repository
-- **Reference phase-specific guides** during planning and execution
-- **Add process-specific docs** to `.copilot/` if you want Copilot Spaces to use them as context
-- **Contribute improvements** via the [Add Content to Project Management Process Docs](../.github/ISSUE_TEMPLATE/add-update-content-to-process-docs.yml) issue template
-
-## Communication Cadence
-
-- Weekly sync between PM + Product Manager
-- Twice-weekly standups for delivery team (or as agreed)
-- Monthly stakeholder updates
-- Ad-hoc escalations as needed
-
-## Have feedback?
-
-Found a gap? Want to improve a process? Use the [Add Content to Project Management Process Docs](../.github/ISSUE_TEMPLATE/add-update-content-to-process-docs.yml) template to suggest updates.
-
----
-
-**Last updated:** 2026-05-11
+Notes
+- Keep process documents concise and actionable — link to templates and examples rather than duplicating long content.
+- Maintain a brief changelog or notes in each doc when you make substantive changes so teams can track updates.
